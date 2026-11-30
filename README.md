@@ -623,3 +623,12 @@ Omnish is distributed under the **GNU General Public License v3.0**. See [LICENS
   <br>
   <sub>Built for Linux. Made to stay lightweight. At home in BubbleOS.</sub>
 </p>
+
+## Related projects
+
+- [URAAM](https://github.com/Ruraam/Uraam) — Android ADB application management and debloating toolkit.
+- [Debup](https://github.com/Ruraam/debup) — Hybrid APT and GitHub Releases package manager for Debian-based systems.
+- [ULPM](https://github.com/Ruraam/ulpm) — Rootless, sandboxed Linux application runtime and LPK package format.
+- [BubbleOS](https://github.com/Ruraam/Bubbleos) — Experimental immutable, atomic Linux operating system.
+- [BubbleWM](https://github.com/Ruraam/BubbleWM) — Native, lightweight Wayland compositor written in Rust.
+- [BubbleTerm](https://github.com/Ruraam/BubbleTerm) — Native Wayland terminal emulator written in Rust.
